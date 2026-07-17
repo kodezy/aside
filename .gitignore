@@ -1,0 +1,12 @@
+# Build
+.build/
+.swiftpm/
+Aside.app/
+
+# macOS
+.DS_Store
+
+# Local agent / plan artifacts
+.superpowers/
+docs/superpowers/
+AGENTS.md
